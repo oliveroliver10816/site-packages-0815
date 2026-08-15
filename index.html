@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site packages — 15 August 2026</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--edge:#262b35;--fg:#e6e9ef;--dim:#98a1b0;--acc:#5ad1a0;--warn:#ffb84d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{width:min(1500px,94vw);margin-inline:auto;padding:40px 0 70px}
+h1{font-size:clamp(28px,3.4vw,44px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--dim);margin:0 0 30px;max-width:80ch}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:24px 28px;margin:0 0 28px}
+.panel h2{margin:0 0 12px;font-size:20px}
+.panel ol,.panel ul{margin:0;padding-left:22px}
+.panel li{margin-bottom:9px}
+code{background:#0b0d11;border:1px solid var(--edge);border-radius:4px;padding:1px 6px;font-size:.92em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.swatch{height:8px}
+.body{padding:20px 22px 22px}
+.card h3{margin:0 0 2px;font-size:20px}
+.dom{margin:0 0 10px;color:var(--acc);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.tag{margin:0 0 14px;color:var(--dim);font-size:15px}
+dl{margin:0 0 12px;font-size:14px}
+dt{color:var(--dim);margin-top:9px}
+dd{margin:2px 0 0}
+.note{background:#2a2113;border:1px solid #5a4620;border-radius:8px;padding:11px 14px;font-size:14px;color:var(--warn);margin:0 0 14px}
+.dl a{display:inline-block;background:var(--acc);color:#06231a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:8px}
+.dl a:hover{background:#7ee0ba}
+.dl span{display:block;color:var(--dim);font-size:13px;margin-top:8px}
+.warn{border-color:#5a4620;background:#241d12}
+.warn h2{color:var(--warn)}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Site packages — 15 August 2026</h1>
+<p class="sub">Twenty independent static websites, one per brand. Each is a complete site:
+9 pages, its own typefaces, palette, layout, copy, favicon, social card, sitemap and mailbox.
+Nothing is shared between them except the build tooling.</p>
+
+<div class="panel warn">
+<h2>Read this before uploading anything</h2>
+<ol>
+  <li><b>Set the real domain first.</b> Every package ships <code>set-domain.sh</code>. Run
+  <code>./set-domain.sh yourdomain.com</code> inside the unzipped folder <em>before</em> upload —
+  it rewrites every canonical URL, Open Graph URL, sitemap entry, form target and redirect,
+  and the mailbox address.</li>
+  <li><b>Create the mailbox in cPanel</b>, then submit that site's form once and click the
+  activation email FormSubmit sends back. One activation per site — twenty clicks in total.
+  Until that is done the form silently goes nowhere.</li>
+  <li><b>Stagger the launches</b> and spread the hosting. These sites are deliberately unrelated
+  to each other; putting all twenty live on one IP on one day undoes that.</li>
+  <li><b>Never cross-link them.</b> No footer link, no "our other sites", nothing.</li>
+  <li><b>If you add analytics</b>, edit that site's <code>privacy.html</code> in the same change.
+  All twenty currently state truthfully that there is no analytics and there are no cookies.</li>
+  <li><b>No site in this batch has a phone number</b>, deliberately — a phone on a software site
+  is the strongest trigger for Google's third-party technical-support policy. If you add one, you
+  are taking that risk on knowingly.</li>
+</ol>
+</div>
+
+<div class="grid">
+<article class="card">
+  <div class="swatch" style="background:#2B2A6B"></div>
+  <div class="body">
+    <h3>Appiterate</h3>
+    <p class="dom">appiterate.com</p>
+    <p class="tag">Mobile app experimentation</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>hello@appiterate.com</code></dd>
+      <dt>Typefaces</dt><dd>Sora + Inter Tight</dd>
+      <dt>Content pages</dt><dd>experiments.html, onboarding-flows.html, measurement-plan.html, early-access.html</dd>
+    </dl>
+    <p class="note">Brand dead (acquired); appiterate.com is held.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/appiterate.zip">Download appiterate.zip</a>
+      <span>240 KB · md5 <code>f542d112ec7e</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#23201C"></div>
+  <div class="body">
+    <h3>Argyle Social</h3>
+    <p class="dom">argylesocial.com</p>
+    <p class="tag">Social marketing operations</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>desk@argylesocial.com</code></dd>
+      <dt>Typefaces</dt><dd>Fraunces + Karla</dd>
+      <dt>Content pages</dt><dd>publishing-rhythm.html, audience-listening.html, campaign-briefs.html, subscribe.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/argylesocial.zip">Download argylesocial.zip</a>
+      <span>495 KB · md5 <code>a96fc3da6949</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#10202E"></div>
+  <div class="body">
+    <h3>Aria Insights</h3>
+    <p class="dom">ariainsights.com</p>
+    <p class="tag">Drone survey data</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>survey@ariainsights.com</code></dd>
+      <dt>Typefaces</dt><dd>Chakra Petch + Public Sans</dd>
+      <dt>Content pages</dt><dd>survey-workflows.html, data-products.html, flight-coverage.html, talk-to-us.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/ariainsights.zip">Download ariainsights.zip</a>
+      <span>710 KB · md5 <code>db53a7a42efb</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#141414"></div>
+  <div class="body">
+    <h3>ArsDigita</h3>
+    <p class="dom">arsdigita.com</p>
+    <p class="tag">Web application studio</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>studio@arsdigita.com</code></dd>
+      <dt>Typefaces</dt><dd>Newsreader + IBM Plex Sans</dd>
+      <dt>Content pages</dt><dd>how-we-build.html, application-patterns.html, engagements.html, start-a-project.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/arsdigita.zip">Download arsdigita.zip</a>
+      <span>281 KB · md5 <code>e7adabfd390b</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#06231F"></div>
+  <div class="body">
+    <h3>DotCloud</h3>
+    <p class="dom">dotcloud.com</p>
+    <p class="tag">Application deployment platform</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>deploy@dotcloud.com</code></dd>
+      <dt>Typefaces</dt><dd>Outfit + Rubik</dd>
+      <dt>Content pages</dt><dd>deploy-pipeline.html, runtime-environments.html, scaling-model.html, join-waitlist.html</dd>
+    </dl>
+    <p class="note">Brand retired (it became a container company). Domain is held.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/dotcloud.zip">Download dotcloud.zip</a>
+      <span>369 KB · md5 <code>5c31b3a958d9</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#1F2328"></div>
+  <div class="body">
+    <h3>FoundationDB</h3>
+    <p class="dom">foundationdb.com</p>
+    <p class="tag">Transactional storage engine</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>engineering@foundationdb.com</code></dd>
+      <dt>Typefaces</dt><dd>Spectral + Source Sans 3</dd>
+      <dt>Content pages</dt><dd>architecture.html, consistency-model.html, capacity-planning.html, technical-enquiry.html</dd>
+    </dl>
+    <p class="note">⚠ Rename before launch — FoundationDB is a live product (Apple's, released 7.3.77 on 2026-04-16) in this exact category. Trademark collision would get ads disapproved, not just the site.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/foundationdb.zip">Download foundationdb.zip</a>
+      <span>433 KB · md5 <code>138bb72b7c95</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#3B1F4E"></div>
+  <div class="body">
+    <h3>LayerVault</h3>
+    <p class="dom">layervault.com</p>
+    <p class="tag">Design file versioning</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>studio@layervault.com</code></dd>
+      <dt>Typefaces</dt><dd>Bricolage Grotesque + Work Sans</dd>
+      <dt>Content pages</dt><dd>version-history.html, review-rounds.html, handoff.html, request-invite.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/layervault.zip">Download layervault.zip</a>
+      <span>641 KB · md5 <code>0e856ea43e09</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#123A2B"></div>
+  <div class="body">
+    <h3>Lookery</h3>
+    <p class="dom">lookery.com</p>
+    <p class="tag">Privacy-first web analytics</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>analytics@lookery.com</code></dd>
+      <dt>Typefaces</dt><dd>Archivo + Lora</dd>
+      <dt>Content pages</dt><dd>metrics-explained.html, privacy-first-tracking.html, reporting-cadence.html, book-a-walkthrough.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/lookery.zip">Download lookery.zip</a>
+      <span>214 KB · md5 <code>c7d8d468cdcd</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#1B3FA0"></div>
+  <div class="body">
+    <h3>Mailbox</h3>
+    <p class="dom">mailboxapp.com</p>
+    <p class="tag">Email triage for phones</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>hello@mailboxapp.com</code></dd>
+      <dt>Typefaces</dt><dd>Epilogue + Nunito Sans</dd>
+      <dt>Content pages</dt><dd>triage-rules.html, focus-modes.html, attachments-and-search.html, get-notified.html</dd>
+    </dl>
+    <p class="note">Brand retired by its acquirer. Built on mailboxapp.com because mailbox.com is a live email service.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/mailbox.zip">Download mailbox.zip</a>
+      <span>358 KB · md5 <code>b6e027fcfdca</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#2A2A2E"></div>
+  <div class="body">
+    <h3>MatterFab</h3>
+    <p class="dom">matterfab.com</p>
+    <p class="tag">Metal additive manufacturing</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>works@matterfab.com</code></dd>
+      <dt>Typefaces</dt><dd>Oswald + Cabin</dd>
+      <dt>Content pages</dt><dd>process-monitoring.html, materials-and-parameters.html, build-planning.html, enquiry.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/matterfab.zip">Download matterfab.zip</a>
+      <span>525 KB · md5 <code>4ecea7808d79</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#101833"></div>
+  <div class="body">
+    <h3>OpTier</h3>
+    <p class="dom">optier.com</p>
+    <p class="tag">Business transaction monitoring</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>contact@optier.com</code></dd>
+      <dt>Typefaces</dt><dd>Manrope + Bitter</dd>
+      <dt>Content pages</dt><dd>transaction-tracing.html, service-baselines.html, alerting-policy.html, request-a-demo.html</dd>
+    </dl>
+    <p class="note">Brand dead since 2013; optier.com is held.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/optier.zip">Download optier.zip</a>
+      <span>512 KB · md5 <code>b9b5f5d2660c</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0B0B0F"></div>
+  <div class="body">
+    <h3>Pixate</h3>
+    <p class="dom">pixate.com</p>
+    <p class="tag">Mobile interaction prototyping</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>beta@pixate.com</code></dd>
+      <dt>Typefaces</dt><dd>Syne + DM Sans</dd>
+      <dt>Content pages</dt><dd>interaction-playground.html, prototype-anatomy.html, design-to-device.html, join-the-beta.html</dd>
+    </dl>
+    <p class="note">Brand retired by its acquirer; pixate.com is held. Rename at domain purchase.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/pixate.zip">Download pixate.zip</a>
+      <span>242 KB · md5 <code>70e714b8d6c2</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0F2FE0"></div>
+  <div class="body">
+    <h3>PostRocket</h3>
+    <p class="dom">postrocket.com</p>
+    <p class="tag">Social post craft toolkit</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>editor@postrocket.com</code></dd>
+      <dt>Typefaces</dt><dd>Anton + Figtree</dd>
+      <dt>Content pages</dt><dd>post-formats.html, timing-grid.html, caption-craft.html, newsletter.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/postrocket.zip">Download postrocket.zip</a>
+      <span>376 KB · md5 <code>2f0aa2309253</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0D1117"></div>
+  <div class="body">
+    <h3>RethinkDB</h3>
+    <p class="dom">rethinkdb.com</p>
+    <p class="tag">Realtime push database</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>team@rethinkdb.com</code></dd>
+      <dt>Typefaces</dt><dd>JetBrains Mono + Atkinson Hyperlegible</dd>
+      <dt>Content pages</dt><dd>changefeeds.html, query-language.html, cluster-basics.html, contact-the-team.html</dd>
+    </dl>
+    <p class="note">⚠ Rename before launch — rethinkdb.com resolves to a live open-source project in this exact category.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/rethinkdb.zip">Download rethinkdb.zip</a>
+      <span>310 KB · md5 <code>2f7faf4ebf56</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#7A1F3D"></div>
+  <div class="body">
+    <h3>RewardMe</h3>
+    <p class="dom">rewardme.com</p>
+    <p class="tag">Loyalty for independent shops</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>shops@rewardme.com</code></dd>
+      <dt>Typefaces</dt><dd>Poppins + Mulish</dd>
+      <dt>Content pages</dt><dd>program-design.html, member-lifecycle.html, store-rollout.html, see-it-live.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/rewardme.zip">Download rewardme.zip</a>
+      <span>529 KB · md5 <code>a18bffd36c55</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0A2540"></div>
+  <div class="body">
+    <h3>Salorix</h3>
+    <p class="dom">salorix.com</p>
+    <p class="tag">Social measurement software</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>reports@salorix.com</code></dd>
+      <dt>Typefaces</dt><dd>Instrument Sans + Libre Franklin</dd>
+      <dt>Content pages</dt><dd>measurement-framework.html, channel-mix.html, report-builder.html, request-access.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/salorix.zip">Download salorix.zip</a>
+      <span>229 KB · md5 <code>17adf5487967</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#2E7D4F"></div>
+  <div class="body">
+    <h3>Springpad</h3>
+    <p class="dom">springpad.com</p>
+    <p class="tag">Save anything, find it later</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>notes@springpad.com</code></dd>
+      <dt>Typefaces</dt><dd>Quicksand + Assistant</dd>
+      <dt>Content pages</dt><dd>capture.html, boards-and-lists.html, sync-and-offline.html, join-the-list.html</dd>
+    </dl>
+    <p class="note">Brand dead since 2014; springpad.com is held.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/springpad.zip">Download springpad.zip</a>
+      <span>448 KB · md5 <code>db359df7afde</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#1A2A44"></div>
+  <div class="body">
+    <h3>Transpose</h3>
+    <p class="dom">transpose.com</p>
+    <p class="tag">Structured records for teams</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>records@transpose.com</code></dd>
+      <dt>Typefaces</dt><dd>Space Mono + Lexend</dd>
+      <dt>Content pages</dt><dd>record-templates.html, relationships.html, import-and-export.html, arrange-a-tour.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/transpose.zip">Download transpose.zip</a>
+      <span>372 KB · md5 <code>47ed5c84e080</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#35233A"></div>
+  <div class="body">
+    <h3>MotionThink</h3>
+    <p class="dom">motionthink.com</p>
+    <p class="tag">Planning tools for solo professionals</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>hello@motionthink.com</code></dd>
+      <dt>Typefaces</dt><dd>Playfair Display + Jost</dd>
+      <dt>Content pages</dt><dd>week-planner.html, project-tracking.html, working-solo.html, try-it-first.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/motionthink.zip">Download motionthink.zip</a>
+      <span>631 KB · md5 <code>d3268fd24f39</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#8C2F1D"></div>
+  <div class="body">
+    <h3>Singulution</h3>
+    <p class="dom">singulution.com</p>
+    <p class="tag">Counter and stockroom software</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>counter@singulution.com</code></dd>
+      <dt>Typefaces</dt><dd>Bebas Neue + Heebo</dd>
+      <dt>Content pages</dt><dd>counter-workflow.html, stock-control.html, staff-rota.html, book-a-session.html</dd>
+    </dl>
+    
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v1/singulution.zip">Download singulution.zip</a>
+      <span>472 KB · md5 <code>187e1c99ec87</code></span></p>
+  </div>
+</article>
+</div>
+</div>
+</body>
+</html>
