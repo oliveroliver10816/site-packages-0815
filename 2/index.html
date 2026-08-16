@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site packages — 15 August 2026</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--edge:#262b35;--fg:#e6e9ef;--dim:#98a1b0;--acc:#5ad1a0;--warn:#ffb84d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{width:min(1500px,94vw);margin-inline:auto;padding:40px 0 70px}
+h1{font-size:clamp(28px,3.4vw,44px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--dim);margin:0 0 30px;max-width:80ch}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:24px 28px;margin:0 0 28px}
+.panel h2{margin:0 0 12px;font-size:20px}
+.panel ol,.panel ul{margin:0;padding-left:22px}
+.panel li{margin-bottom:9px}
+code{background:#0b0d11;border:1px solid var(--edge);border-radius:4px;padding:1px 6px;font-size:.92em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.swatch{height:8px}
+.body{padding:20px 22px 22px}
+.card h3{margin:0 0 2px;font-size:20px}
+.dom{margin:0 0 10px;color:var(--acc);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.tag{margin:0 0 14px;color:var(--dim);font-size:15px}
+dl{margin:0 0 12px;font-size:14px}
+dt{color:var(--dim);margin-top:9px}
+dd{margin:2px 0 0}
+.note{background:#2a2113;border:1px solid #5a4620;border-radius:8px;padding:11px 14px;font-size:14px;color:var(--warn);margin:0 0 14px}
+.dl a{display:inline-block;background:var(--acc);color:#06231a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:8px}
+.dl a:hover{background:#7ee0ba}
+.dl span{display:block;color:var(--dim);font-size:13px;margin-top:8px}
+.warn{border-color:#5a4620;background:#241d12}
+.warn h2{color:var(--warn)}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Site packages — 15 August 2026</h1>
+<p class="sub">Twenty independent static websites, one per brand. Each is a complete site:
+9 pages, its own typefaces, palette, layout, copy, favicon, social card, sitemap and mailbox.
+Nothing is shared between them except the build tooling.</p>
+
+<div class="panel warn">
+<h2>Read this before uploading anything</h2>
+<ol>
+  <li><b>Set the real domain first.</b> Every package ships <code>set-domain.sh</code>. Run
+  <code>./set-domain.sh yourdomain.com</code> inside the unzipped folder <em>before</em> upload —
+  it rewrites every canonical URL, Open Graph URL, sitemap entry, form target and redirect,
+  and the mailbox address.</li>
+  <li><b>Create the mailbox in cPanel</b>, then submit that site's form once and click the
+  activation email FormSubmit sends back. One activation per site — twenty clicks in total.
+  Until that is done the form silently goes nowhere.</li>
+  <li><b>Stagger the launches</b> and spread the hosting. These sites are deliberately unrelated
+  to each other; putting all twenty live on one IP on one day undoes that.</li>
+  <li><b>Never cross-link them.</b> No footer link, no "our other sites", nothing.</li>
+  <li><b>If you add analytics</b>, edit that site's <code>privacy.html</code> in the same change.
+  All twenty currently state truthfully that there is no analytics and there are no cookies.</li>
+  <li><b>No site in this batch has a phone number</b>, deliberately — a phone on a software site
+  is the strongest trigger for Google's third-party technical-support policy. If you add one, you
+  are taking that risk on knowingly.</li>
+</ol>
+</div>
+
+<div class="grid">
+<article class="card">
+  <div class="swatch" style="background:#0A1F33"></div>
+  <div class="body">
+    <h3>WorldOS</h3>
+    <p class="dom">worldos.com</p>
+    <p class="tag">Edge delivery networks</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>network@worldos.com</code></dd>
+      <dt>Typefaces</dt><dd>Red Hat Display + Overpass</dd>
+      <dt>Content pages</dt><dd>edge-network.html, routing-model.html, capacity-map.html, get-in-touch.html</dd>
+    </dl>
+    <p class="note">worldos.com is held and returns a 503.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/worldos.zip">Download worldos.zip</a>
+      <span>352 KB · md5 <code>e1c4922df36e</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#2A1240"></div>
+  <div class="body">
+    <h3>Yottio</h3>
+    <p class="dom">yottio.com</p>
+    <p class="tag">Viewer video collection</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>video@yottio.com</code></dd>
+      <dt>Typefaces</dt><dd>Unbounded + Mukta</dd>
+      <dt>Content pages</dt><dd>collecting-clips.html, rights-and-consent.html, review-queue.html, request-a-preview.html</dd>
+    </dl>
+    <p class="note">yottio.com has no DNS record at all — of these ten it is the one that looks genuinely free to register.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/yottio.zip">Download yottio.zip</a>
+      <span>180 KB · md5 <code>6be1620e648d</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#14121F"></div>
+  <div class="body">
+    <h3>Zapstream</h3>
+    <p class="dom">zapstream.com</p>
+    <p class="tag">Live broadcast tooling</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>broadcast@zapstream.com</code></dd>
+      <dt>Typefaces</dt><dd>Titillium Web + Asap</dd>
+      <dt>Content pages</dt><dd>broadcast-setup.html, stream-health.html, event-runbook.html, go-live-with-us.html</dd>
+    </dl>
+    <p class="note">⚠ zapstream.com is IN USE by an unrelated live business (it serves "Hammer Media Group"). The domain is not available; check the brand name itself before launch.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/zapstream.zip">Download zapstream.zip</a>
+      <span>369 KB · md5 <code>e135a4f39f91</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0E3B4B"></div>
+  <div class="body">
+    <h3>Drop.io</h3>
+    <p class="dom">dropio.com</p>
+    <p class="tag">Shared file spaces</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>files@dropio.com</code></dd>
+      <dt>Typefaces</dt><dd>Kanit + Hind</dd>
+      <dt>Content pages</dt><dd>shared-spaces.html, file-handover.html, retention-rules.html, request-a-space.html</dd>
+    </dl>
+    <p class="note">⚠ drop.io serves a live product called DROP. Built on dropio.com, which is held but not published. Treat the name as contested and rename if the real domain has to differ much.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/dropio.zip">Download dropio.zip</a>
+      <span>280 KB · md5 <code>b658e6a9af7e</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#4A1D53"></div>
+  <div class="body">
+    <h3>Picnik</h3>
+    <p class="dom">picnik.com</p>
+    <p class="tag">Photo editing in the browser</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>edits@picnik.com</code></dd>
+      <dt>Typefaces</dt><dd>Baloo 2 + Nunito</dd>
+      <dt>Content pages</dt><dd>editing-basics.html, photo-fixes.html, export-sizes.html, say-hello.html</dd>
+    </dl>
+    <p class="note">⚠ picnik.com resolves to Google (which bought and closed Picnik) and returns 404. The domain will not be for sale; a different domain, and probably a different name, is needed.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/picnik.zip">Download picnik.zip</a>
+      <span>362 KB · md5 <code>c3cfe8450824</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#23303B"></div>
+  <div class="body">
+    <h3>Beepi</h3>
+    <p class="dom">beepi.com</p>
+    <p class="tag">Selling a used vehicle privately</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>listings@beepi.com</code></dd>
+      <dt>Typefaces</dt><dd>Big Shoulders Display + Roboto Flex</dd>
+      <dt>Content pages</dt><dd>listing-a-vehicle.html, condition-report.html, meeting-a-buyer.html, ask-a-question.html</dd>
+    </dl>
+    <p class="note">Brand dead since 2017; beepi.com is held and returns 404. The site is written as a guide, not a dealer — that framing is what keeps it out of the banned categories, so keep it if you rename.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/beepi.zip">Download beepi.zip</a>
+      <span>363 KB · md5 <code>225c4bfbbf39</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#4A2E1F"></div>
+  <div class="body">
+    <h3>Howell Market</h3>
+    <p class="dom">howellmarket.com</p>
+    <p class="tag">A marketplace for independent sellers</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>sellers@howellmarket.com</code></dd>
+      <dt>Typefaces</dt><dd>Zilla Slab + Catamaran</dd>
+      <dt>Content pages</dt><dd>seller-standards.html, product-photos.html, order-handling.html, apply-to-sell.html</dd>
+    </dl>
+    <p class="note">howellmarket.com serves a holding page.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/howellmarket.zip">Download howellmarket.zip</a>
+      <span>406 KB · md5 <code>e7e76222ed04</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#2C3A5A"></div>
+  <div class="body">
+    <h3>LocalTown</h3>
+    <p class="dom">localtown.com</p>
+    <p class="tag">Shops and makers near you</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>makers@localtown.com</code></dd>
+      <dt>Typefaces</dt><dd>Yeseva One + Merriweather Sans</dd>
+      <dt>Content pages</dt><dd>shop-directory.html, market-days.html, joining-the-map.html, add-your-shop.html</dd>
+    </dl>
+    <p class="note">localtown.com resolves and serves an empty page — held by somebody.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/localtown.zip">Download localtown.zip</a>
+      <span>437 KB · md5 <code>928ca0f2e8f1</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#0F5257"></div>
+  <div class="body">
+    <h3>ToyGaroo</h3>
+    <p class="dom">toygaroo.com</p>
+    <p class="tag">Toy rental by subscription</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>play@toygaroo.com</code></dd>
+      <dt>Typefaces</dt><dd>Fredoka + Varela Round</dd>
+      <dt>Content pages</dt><dd>how-rental-works.html, age-ranges.html, cleaning-and-returns.html, start-a-plan.html</dd>
+    </dl>
+    <p class="note">Brand dead since 2012; toygaroo.com is held and refuses requests.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/toygaroo.zip">Download toygaroo.zip</a>
+      <span>319 KB · md5 <code>7b1e0133ba5b</code></span></p>
+  </div>
+</article><article class="card">
+  <div class="swatch" style="background:#453A5C"></div>
+  <div class="body">
+    <h3>Totsy</h3>
+    <p class="dom">totsy.com</p>
+    <p class="tag">Everyday things for family life</p>
+    <dl>
+      <dt>Mailbox to create</dt><dd><code>family@totsy.com</code></dd>
+      <dt>Typefaces</dt><dd>Marcellus + Hanken Grotesk</dd>
+      <dt>Content pages</dt><dd>shop-edits.html, sizing-guide.html, gift-picks.html, join-us.html</dd>
+    </dl>
+    <p class="note">Brand dead since 2013; totsy.com is parked on Shopify and returns 404.</p>
+    <p class="dl"><a href="https://github.com/oliveroliver10816/site-packages-0815/releases/download/v2/totsy.zip">Download totsy.zip</a>
+      <span>365 KB · md5 <code>422a1d5db4a3</code></span></p>
+  </div>
+</article>
+</div>
+</div>
+</body>
+</html>
