@@ -46,10 +46,12 @@ Nothing is shared between them except the build tooling.</p>
 <div class="panel warn">
 <h2>Read this before uploading anything</h2>
 <ol>
-  <li><b>Set the real domain first.</b> Every package ships <code>set-domain.sh</code>. Run
-  <code>./set-domain.sh yourdomain.com</code> inside the unzipped folder <em>before</em> upload —
-  it rewrites every canonical URL, Open Graph URL, sitemap entry, form target and redirect,
-  and the mailbox address.</li>
+  <li><b>Upload it to any domain — nothing to set first.</b> Canonical and Open Graph URLs are
+  plain paths, and the form's redirect is filled in by the page itself from whatever address it is
+  served on. The brand's own address is still written in two places on purpose: the mailbox the form
+  posts to, and <code>sitemap.xml</code> plus the <code>Sitemap:</code> line in <code>robots.txt</code>
+  (the sitemap standard requires a full address). Edit those two by hand if the domain you buy is
+  a different one.</li>
   <li><b>Create the mailbox in cPanel</b>, then submit that site's form once and click the
   activation email FormSubmit sends back. One activation per site — twenty clicks in total.
   Until that is done the form silently goes nowhere.</li>
